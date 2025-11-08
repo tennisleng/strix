@@ -193,6 +193,7 @@ export LLM_API_KEY="your-api-key"
 # Optional
 export LLM_API_BASE="your-api-base-url"  # if using a local model, e.g. Ollama, LMStudio
 export PERPLEXITY_API_KEY="your-api-key"  # for search capabilities
+export STRIX_LLM_TIMEOUT="240"  # LLM request timeout in seconds (default: 180)
 ```
 
 [📚 View supported AI models](https://docs.litellm.ai/docs/providers)
